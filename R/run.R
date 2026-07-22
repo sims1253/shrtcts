@@ -118,7 +118,7 @@ shortcut_get <- function(.name, .path_shortcuts = NULL) {
   source(.path_shortcuts, local = shrtct_env)
 
   if (!.name %in% names(shrtct_env)) {
-    stop("'", .name, "' is not a named function in '", path, '".')
+    stop("'", .name, "' is not a named function in '", .path_shortcuts, "'.")
   }
 
   return(shrtct_env[[.name]])
